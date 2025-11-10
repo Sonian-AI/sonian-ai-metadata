@@ -1,0 +1,36 @@
+{
+  "name": "SONIAN AI Rewards Token",
+  "symbol": "SONIAN",
+  "description": "The official SONIAN AI Rewards token for Cybersonian Exchange. This token can only be used inside Cybersonian.com",
+  "seller_fee_basis_points": 0,
+  "image": "logo.jpg",
+  "attributes": [
+    {
+      "trait_type": "Utility",
+      "value": "Cybersonian Exchange"
+    },
+    {
+      "trait_type": "Reward System",
+      "value": "50% fee redistribution"
+    }
+  ],
+  "collection": {
+    "name": "Cybersonian Collection",
+    "family": "SONIAN AI"
+  },
+  "properties": {
+    "files": [
+      {
+        "uri": "logo.jpg",
+        "type": "image/jpg"
+      }
+    ],
+    "category": "image",
+    "creators": [
+      {
+        "address": "YOUR_SOLANA_ADDRESS_HERE",
+        "share": 100
+      }
+    ]
+  }
+}
